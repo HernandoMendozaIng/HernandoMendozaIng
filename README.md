@@ -3,6 +3,8 @@
 **Ingeniero de Sistemas · Desarrollo de software asistido por IA · Futuro analista de datos**<br>
 *Systems Engineer · AI-assisted software development · Data analyst in training*
 
+**[Portafolio · Portfolio ↗](https://hernando-mendoza.vercel.app)** · [LinkedIn ↗](https://www.linkedin.com/in/hernando-mendoza-pernett-62b670401/)
+
 [Español](#español) · [English](#english)
 
 <br>
