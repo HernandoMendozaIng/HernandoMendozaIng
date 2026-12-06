@@ -26,7 +26,7 @@ También he trabajado con React Native y Expo, JPA, Flyway, JWT, scikit-learn, p
 
 <a href="https://github.com/HernandoMendozaIng/alertapp-valledupar"><img src="assets/alertapp.jpg" width="100%" alt="Mapa de Valledupar con una ruta segura a pie"></a>
 
-Además estoy haciendo con una diseñadora la web del Centro Clínico Santiago, una IPS de Santa Marta, con la consulta de resultados en Laravel. Ese código es del cliente.
+Además estoy haciendo con una compañera la web del Centro Clínico Santiago, una IPS de Santa Marta, con la consulta de resultados en Laravel. Ese código es del cliente.
 
 ---
 
