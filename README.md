@@ -1,70 +1,33 @@
-<img src="assets/cabecera.jpg" width="100%" alt="Hernando Mendoza, desarrollador full stack junior en Santa Marta, Colombia. A la derecha, la bahía de Taganga.">
+### Hola, soy Hernando
 
-Terminé Ingeniería de Sistemas en la UNAD. He hecho sitios y sistemas para una clínica, hoteles y pymes de la Costa: desde hablar con el cliente y escribir la especificación hasta las pruebas y el despliegue.
+Programo desde Santa Marta. Acabo de terminar Ingeniería de Sistemas en la UNAD y casi todo lo que sé lo aprendí haciendo cosas para gente real: una clínica, dos hoteles, algunas pymes de la Costa y la oficina de Registro y Control de la UNAD, donde soy monitor.
 
-**Ahora mismo**
+Ahora busco mi primer trabajo como desarrollador, remoto o en Santa Marta o Valledupar. En febrero de 2027 empiezo una especialización en ciencia de datos.
 
-- **Trabajando en:** el sitio web y la consulta de resultados del Centro Clínico Santiago.
-- **Lo que viene:** la especialización en Ciencia de Datos y Analítica, desde febrero de 2027.
-- **Busco:** mi primer empleo como desarrollador, remoto o presencial en Santa Marta o Valledupar.
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,nodejs,express,java,spring,php,laravel,python,fastapi,flask,postgres,supabase,firebase,vitest,githubactions&perline=10" alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind, Node.js, Express, Java, Spring, PHP, Laravel, Python, FastAPI, Flask, PostgreSQL, Supabase, Firebase, Vitest, GitHub Actions">
 
-## Proyectos
+También he trabajado con React Native y Expo, JPA, Flyway, JWT, scikit-learn, pytest y Playwright.
 
-### NessaStay PMS
+#### Algunas cosas que he hecho
 
-<a href="https://nessastay-pms-mu.vercel.app"><img src="assets/nessastay.jpg" width="100%" alt="Panel administrativo de NessaStay con sedes, empleados, habitaciones y rendimiento por departamento"></a>
+**[NessaStay](https://nessastay-pms-mu.vercel.app)**: un sistema para administrar hoteles (reservas, recepción, housekeeping, restaurante y el reporte SIRE a Migración). Lo hicimos entre un compañero y yo. React, TypeScript y Supabase. [Código](https://github.com/HernandoMendozaIng/nessastay-pms)
 
-Gestión hotelera para varios hoteles: reservas, recepción, housekeeping, restaurante, reportes y registro SIRE. La hice con un compañero.
+<a href="https://nessastay-pms-mu.vercel.app"><img src="assets/nessastay.jpg" width="100%" alt="Panel administrativo de NessaStay"></a>
 
-**React, TypeScript, Supabase, Vitest, Playwright.** [Ver la demo](https://nessastay-pms-mu.vercel.app) o [el código](https://github.com/HernandoMendozaIng/nessastay-pms).
+**[Bitácora de archivo](https://github.com/HernandoMendozaIng/bitacora-archivo-unad)**: en la monitoría teníamos que revisar miles de expedientes de estudiantes a mano. Hice esta app para hacerlo más rápido: lee la cédula con la cámara, le dictas los documentos de cada carpeta y lleva el avance de cada monitor. La usamos todos los días.
 
-### Bitácora de archivo UNAD
+<a href="https://github.com/HernandoMendozaIng/bitacora-archivo-unad"><img src="assets/bitacora.jpg" width="100%" alt="Tablero de la bitácora con expedientes revisados y actividad por día"></a>
 
-<a href="https://github.com/HernandoMendozaIng/bitacora-archivo-unad"><img src="assets/bitacora.jpg" width="100%" alt="Tablero de Registro y Control con expedientes revisados, cajas culminadas y un mapa de actividad por día"></a>
+**[Hotel Los Veleros](https://web-veleros.vercel.app)**: el sitio nuevo de un hotel en Pozos Colorados, con buscador de disponibilidad. Next.js y Tailwind. [Código](https://github.com/HernandoMendozaIng/web-Veleros)
 
-El sistema que usamos en la monitoría de la UNAD para reorganizar los expedientes de los estudiantes. Lee la cédula con OCR y por código de barras, registra los documentos por dictado de voz y lleva el avance de cada monitor. Tiene 137 pruebas.
+<a href="https://web-veleros.vercel.app"><img src="assets/veleros.jpg" width="100%" alt="Portada del sitio de Hotel Los Veleros"></a>
 
-**React, TypeScript, Firebase, Tesseract, Vitest.** [Ver la demo](https://bitacora-archivo-unad-web-roan.vercel.app) o [el código](https://github.com/HernandoMendozaIng/bitacora-archivo-unad).
+**[AlertApp](https://github.com/HernandoMendozaIng/alertapp-valledupar)**: mi proyecto de grado. Un mapa de riesgo para Valledupar que te propone la ruta más segura para ir a pie, en bici o en carro, según los reportes de la gente. Backend en Spring Boot y un servicio en Python con scikit-learn.
 
-### Hotel Los Veleros
+<a href="https://github.com/HernandoMendozaIng/alertapp-valledupar"><img src="assets/alertapp.jpg" width="100%" alt="Mapa de Valledupar con una ruta segura a pie"></a>
 
-<a href="https://web-veleros.vercel.app"><img src="assets/veleros.jpg" width="100%" alt="Portada del sitio de Hotel Los Veleros: el mar al atardecer y un buscador de disponibilidad"></a>
+Además estoy haciendo con una diseñadora la web del Centro Clínico Santiago, una IPS de Santa Marta, con la consulta de resultados en Laravel. Ese código es del cliente.
 
-Rediseño del sitio de un hotel en Pozos Colorados, Santa Marta, con buscador de disponibilidad y reserva.
+---
 
-**Next.js, TypeScript, Tailwind CSS, Framer Motion.** [Ver la demo](https://web-veleros.vercel.app) o [el código](https://github.com/HernandoMendozaIng/web-Veleros).
-
-### AlertApp Valledupar
-
-<a href="https://github.com/HernandoMendozaIng/alertapp-valledupar"><img src="assets/alertapp.jpg" width="100%" alt="Mapa de Valledupar con una ruta segura a pie que evita los tramos con reportes"></a>
-
-Mi proyecto de grado: app móvil y web con mapa de riesgo, rutas seguras y alertas en tiempo real para las comunas 3 y 4 de Valledupar. Las pruebas corren en GitHub Actions.
-
-**React, Leaflet, Java (Maven), FastAPI, scikit-learn, Playwright.** [Ver el código](https://github.com/HernandoMendozaIng/alertapp-valledupar).
-
-### Otros trabajos
-
-- **Centro Clínico Santiago:** sitio web y consulta de resultados de una IPS de Santa Marta, con pruebas unitarias y de extremo a extremo. Next.js, TypeScript, Vitest y Playwright. El código es del cliente.
-- **[AsistQR](https://github.com/HernandoMendozaIng/asistqr-prototipo):** prototipo de control de asistencia con código QR, en HTML, CSS y JavaScript.
-
-## Con qué trabajo
-
-**Frontend**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind&perline=8&theme=light" alt="Frontend: ts, js, react, nextjs, astro, tailwind" height="48"></picture>
-
-**Backend y datos**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,postgres,python,java,fastapi&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,postgres,python,java,fastapi&perline=8&theme=light" alt="Backend y datos: nodejs, express, supabase, firebase, postgres, python, java, fastapi" height="48"></picture>
-
-**Pruebas y despliegue**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,githubactions,git,vercel&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,githubactions,git,vercel&perline=8&theme=light" alt="Pruebas y despliegue: Vitest, GitHub Actions, Git, Vercel" height="48"></picture>
-
-Y Playwright para las pruebas de extremo a extremo.
-
-## In English
-
-Junior full stack developer from Santa Marta, Colombia. I build websites and internal tools for clinics, hotels and small businesses with React, Next.js and TypeScript, and I'm starting a postgraduate program in Data Science and Analytics in February 2027. Open to remote roles.
-
-<sub>Foto de la cabecera: "Bahía de Taganga - Santa Marta Colombia", de Hugo Quintero, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), vía [Flickr](https://www.flickr.com/photos/92529460@N00/6824220351). Recortada.</sub>
+*In English: I'm a junior full stack developer from Santa Marta, Colombia, looking for my first role. My English is basic but I read documentation every day and I'm working on it.*
