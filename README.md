@@ -59,7 +59,7 @@ Mi proyecto de grado: app móvil y web con mapa de riesgo, rutas seguras y alert
 
 **Pruebas y despliegue**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,playwright,githubactions,git,vercel&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,playwright,githubactions,git,vercel&perline=8&theme=light" alt="Pruebas y despliegue: vitest, playwright, githubactions, git, vercel" height="48"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,githubactions,git,vercel&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,githubactions,git,vercel&perline=8&theme=light" alt="Pruebas y despliegue: vitest, playwright, githubactions, git, vercel" height="48"></picture>
 
 ## In English
 
