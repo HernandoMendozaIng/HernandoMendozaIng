@@ -1,11 +1,7 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="160" alt="Avatar de Hernando Mendoza">
-
-### Hernando Mendoza
-
-Desarrollador full stack junior · Junior full stack developer<br>
-Santa Marta, Colombia
+**Ingeniero de sistemas · desarrollo de software e ingeniería con IA**<br>
+*Systems engineer · software development and AI-assisted engineering*
 
 [Español](#español) · [English](#english)
 
@@ -24,19 +20,19 @@ Santa Marta, Colombia
 
 ## Español
 
-Acabo de terminar Ingeniería de Sistemas en la UNAD. Casi todo lo que sé lo aprendí haciendo cosas para gente real: una clínica, dos hoteles, algunas pymes de la Costa y la oficina de Registro y Control de la UNAD, donde soy monitor. Además del código, hago el diseño en Figma e Illustrator y los videos de los proyectos en Premiere y After Effects.
+Soy ingeniero de sistemas de la UNAD. Construyo software de punta a punta: hablo con el cliente, escribo la especificación, diseño la base de datos y la interfaz, programo el backend y el frontend, lo pruebo y lo despliego. Lo que sé lo aprendí con clientes reales: una clínica, dos hoteles, una plastificadora, una papelería y la oficina de Registro y Control de la UNAD.
 
-**Trabajo con IA todos los días.** Uso asistentes de código como Claude Code y ChatGPT para leer código ajeno, escribir pruebas y revisar cambios, y herramientas generativas para imágenes y video. Lo que sale de ahí lo reviso y lo pruebo antes de subirlo. En AlertApp usé scikit-learn (DBSCAN) para encontrar los puntos calientes de inseguridad a partir de los reportes.
+**Cómo trabajo con IA.** La uso como un equipo que yo dirijo, no como un chat al que le pido cosas. Cada proyecto tiene su archivo de contexto con las reglas, la arquitectura y lo que no se puede tocar. Tengo skills propias y uso MCP para conectar los agentes con GitHub, Figma, Vercel y la base de datos, con hooks que revisan su trabajo. La IA hace el trabajo pesado; yo decido la arquitectura, reviso cada cambio y no doy nada por terminado sin pruebas (Vitest, Playwright, pytest) y un pipeline en GitHub Actions que lo confirme.
 
-Busco mi primer trabajo como desarrollador, remoto o en Santa Marta o Valledupar. En febrero de 2027 empiezo una especialización en ciencia de datos.
+**Aprendiendo ahora:** diseño de sistemas, patrones de diseño, optimización de bases de datos relacionales, Docker y servicios básicos de AWS. En 2027 empiezo una especialización en Ciencia de Datos y Analítica.
 
 ## English
 
-I just finished my Systems Engineering degree at UNAD (Colombia). Most of what I know I learned building things for real clients: a medical clinic, two hotels, small businesses on the Caribbean coast, and the registrar's office at my university, where I work as a student assistant. Besides code, I design in Figma and Illustrator and edit project videos in Premiere and After Effects.
+I'm a systems engineer from UNAD (Colombia). I build software end to end: I talk to the client, write the spec, design the database and the UI, code the backend and frontend, test it and ship it. I learned on real projects for a medical clinic, two hotels, a plastics manufacturer, a stationery store and my university's registrar office.
 
-**I use AI every day.** I work with coding assistants like Claude Code and ChatGPT to read unfamiliar code, write tests and review changes, and with generative tools for images and video. I review and test everything before it ships. In AlertApp I used scikit-learn (DBSCAN) to find crime hotspots from user reports.
+**How I work with AI.** I treat it as a team I direct, not a chat I ask things to. Every project has a context file with its rules, architecture and boundaries. I write my own skills and use MCP to connect agents to GitHub, Figma, Vercel and the database, with hooks that check their work. AI does the heavy lifting; I own the architecture, review every change and nothing is done until the tests (Vitest, Playwright, pytest) and a GitHub Actions pipeline say so.
 
-I'm looking for my first developer role, remote or in Santa Marta / Valledupar. My English is basic, but I read documentation in English every day and I'm improving.
+**Currently learning:** system design, design patterns, relational database optimization, Docker and core AWS services. In 2027 I start a postgraduate program in Data Science and Analytics. English level: B1.
 
 ---
 
