@@ -22,7 +22,7 @@
 
 Soy ingeniero de sistemas de la UNAD. Construyo software de punta a punta: hablo con el cliente, escribo la especificación, diseño la base de datos y la interfaz, programo el backend y el frontend, lo pruebo y lo despliego. Lo que sé lo aprendí con clientes reales: una clínica, dos hoteles, una plastificadora, una papelería y la oficina de Registro y Control de la UNAD.
 
-**Cómo trabajo con IA.** La uso como un equipo que yo dirijo, no como un chat al que le pido cosas. Cada proyecto tiene su archivo de contexto con las reglas, la arquitectura y lo que no se puede tocar. Tengo skills propias y uso MCP para conectar los agentes con GitHub, Figma, Vercel y la base de datos, con hooks que revisan su trabajo. La IA hace el trabajo pesado; yo decido la arquitectura, reviso cada cambio y no doy nada por terminado sin pruebas (Vitest, Playwright, pytest) y un pipeline en GitHub Actions que lo confirme.
+**Cómo trabajo con IA.** La uso como un equipo que yo dirijo, no como un chat al que le pido cosas. Cada proyecto tiene su archivo de contexto con las reglas, la arquitectura y lo que no se puede tocar. Tengo skills propias y uso MCP para conectar los agentes con GitHub, Figma, Vercel y Canva, con hooks que revisan su trabajo. La IA hace el trabajo pesado; yo decido la arquitectura, reviso cada cambio y no doy nada por terminado sin pruebas (Vitest, Playwright, pytest) y un pipeline en GitHub Actions que lo confirme.
 
 **Aprendiendo ahora:** diseño de sistemas, patrones de diseño, optimización de bases de datos relacionales, Docker y servicios básicos de AWS. En 2027 empiezo una especialización en Ciencia de Datos y Analítica.
 
@@ -30,7 +30,7 @@ Soy ingeniero de sistemas de la UNAD. Construyo software de punta a punta: hablo
 
 I'm a systems engineer from UNAD (Colombia). I build software end to end: I talk to the client, write the spec, design the database and the UI, code the backend and frontend, test it and ship it. I learned on real projects for a medical clinic, two hotels, a plastics manufacturer, a stationery store and my university's registrar office.
 
-**How I work with AI.** I treat it as a team I direct, not a chat I ask things to. Every project has a context file with its rules, architecture and boundaries. I write my own skills and use MCP to connect agents to GitHub, Figma, Vercel and the database, with hooks that check their work. AI does the heavy lifting; I own the architecture, review every change and nothing is done until the tests (Vitest, Playwright, pytest) and a GitHub Actions pipeline say so.
+**How I work with AI.** I treat it as a team I direct, not a chat I ask things to. Every project has a context file with its rules, architecture and boundaries. I write my own skills and use MCP to connect agents to GitHub, Figma, Vercel and Canva, with hooks that check their work. AI does the heavy lifting; I own the architecture, review every change and nothing is done until the tests (Vitest, Playwright, pytest) and a GitHub Actions pipeline say so.
 
 **Currently learning:** system design, design patterns, relational database optimization, Docker and core AWS services. In 2027 I start a postgraduate program in Data Science and Analytics. English level: B1.
 
