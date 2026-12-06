@@ -1,7 +1,7 @@
 <div align="center">
 
-**Ingeniero de sistemas · desarrollo de software e ingeniería con IA**<br>
-*Systems engineer · software development and AI-assisted engineering*
+**Ingeniero de Sistemas · Desarrollo de software asistido por IA · Futuro analista de datos**<br>
+*Systems Engineer · AI-assisted software development · Data analyst in training*
 
 [Español](#español) · [English](#english)
 
@@ -20,46 +20,71 @@
 
 ## Español
 
-Soy ingeniero de sistemas de la UNAD. Construyo software de punta a punta: hablo con el cliente, escribo la especificación, diseño la base de datos y la interfaz, programo el backend y el frontend, lo pruebo y lo despliego. Lo que sé lo aprendí con clientes reales: una clínica, dos hoteles, una plastificadora, una papelería y la oficina de Registro y Control de la UNAD.
+Ingeniero de Sistemas (UNAD) enfocado en desarrollo full stack con énfasis en backend. Diseño y construyo sistemas completos: levantamiento de requisitos, modelado de datos relacional, APIs REST, interfaces web, pruebas automatizadas y despliegue continuo. He entregado software en producción para el sector salud, hotelero, manufactura y comercio, y para la oficina de Registro y Control de la UNAD.
 
-**Cómo trabajo con IA.** La uso como un equipo que yo dirijo, no como un chat al que le pido cosas. Cada proyecto tiene su archivo de contexto con las reglas, la arquitectura y lo que no se puede tocar. Tengo skills propias y uso MCP para conectar los agentes con GitHub, Figma, Vercel y Canva, con hooks que revisan su trabajo. La IA hace el trabajo pesado; yo decido la arquitectura, reviso cada cambio y no doy nada por terminado sin pruebas (Vitest, Playwright, pytest) y un pipeline en GitHub Actions que lo confirme.
+**Desarrollo asistido por IA.** Integro agentes de código en todo el ciclo de desarrollo con un *harness* propio:
 
-**Aprendiendo ahora:** diseño de sistemas, patrones de diseño, optimización de bases de datos relacionales, Docker y servicios básicos de AWS. En 2027 empiezo una especialización en Ciencia de Datos y Analítica.
+- **Ingeniería de contexto:** cada repositorio define arquitectura, convenciones y restricciones en archivos de contexto (`CLAUDE.md`, `AGENTS.md`) y memoria persistente entre sesiones.
+- **Herramientas:** *skills* propias para flujos repetibles y servidores **MCP** que conectan los agentes con GitHub, Figma, Vercel y Canva; subagentes para tareas en paralelo.
+- **Guardrails y *human in the loop*:** *hooks* que validan las acciones del agente, revisión de cada *diff* y permisos restringidos.
+- **Verificación:** ningún cambio se integra sin pruebas unitarias y E2E (Vitest, Playwright, pytest) y un *pipeline* de CI en GitHub Actions.
+
+**Profundizando en:** diseño de sistemas distribuidos, patrones de diseño, optimización de bases de datos relacionales (índices, planes de ejecución), contenedores con Docker y servicios de AWS. A partir de 2027, Especialización en Ciencia de Datos y Analítica: Python para análisis, estadística y *machine learning*.
 
 ## English
 
-I'm a systems engineer from UNAD (Colombia). I build software end to end: I talk to the client, write the spec, design the database and the UI, code the backend and frontend, test it and ship it. I learned on real projects for a medical clinic, two hotels, a plastics manufacturer, a stationery store and my university's registrar office.
+Systems Engineer (UNAD, Colombia) focused on full stack development with a backend emphasis. I design and build complete systems: requirements, relational data modeling, REST APIs, web interfaces, automated testing and continuous deployment. I have shipped production software for healthcare, hospitality, manufacturing and retail clients, and for my university's registrar office.
 
-**How I work with AI.** I treat it as a team I direct, not a chat I ask things to. Every project has a context file with its rules, architecture and boundaries. I write my own skills and use MCP to connect agents to GitHub, Figma, Vercel and Canva, with hooks that check their work. AI does the heavy lifting; I own the architecture, review every change and nothing is done until the tests (Vitest, Playwright, pytest) and a GitHub Actions pipeline say so.
+**AI-assisted development.** I integrate coding agents across the whole development cycle with my own harness:
 
-**Currently learning:** system design, design patterns, relational database optimization, Docker and core AWS services. In 2027 I start a postgraduate program in Data Science and Analytics. English level: B1.
+- **Context engineering:** each repository defines architecture, conventions and constraints in context files (`CLAUDE.md`, `AGENTS.md`), plus persistent memory across sessions.
+- **Tooling:** custom skills for repeatable workflows and **MCP** servers connecting agents to GitHub, Figma, Vercel and Canva; subagents for parallel work.
+- **Guardrails and human in the loop:** hooks that validate agent actions, review of every diff and scoped permissions.
+- **Verification:** no change is merged without unit and E2E tests (Vitest, Playwright, pytest) and a GitHub Actions CI pipeline.
+
+**Deepening:** distributed system design, design patterns, relational database optimization (indexing, query plans), Docker and AWS. Starting 2027, postgraduate program in Data Science and Analytics: Python for analysis, statistics and machine learning. English: B1.
 
 ---
 
 ## Proyectos · Projects
 
-**[NessaStay](https://nessastay-pms-mu.vercel.app)**: sistema para administrar hoteles: reservas, recepción, housekeeping, restaurante y reporte SIRE a Migración. Lo hicimos entre un compañero y yo.<br>
-*Hotel management system: bookings, front desk, housekeeping, restaurant and immigration reports. Built with a classmate.*<br>
-React · TypeScript · Supabase · Vitest · Playwright · [Código / Code](https://github.com/HernandoMendozaIng/nessastay-pms)
+**[NessaStay PMS](https://nessastay-pms-mu.vercel.app)** · Sistema de gestión hotelera multi-sede / *Multi-property hotel management system*
+
+SPA en React + TypeScript sobre Supabase (PostgreSQL, Auth y políticas RLS por rol). Módulos de reservas, recepción, housekeeping, POS de restaurante, reportes y generación del reporte SIRE para Migración Colombia. 20 suites de pruebas unitarias con Vitest y pruebas E2E con Playwright. Desarrollado en equipo de dos.<br>
+*React + TypeScript SPA on Supabase (PostgreSQL, Auth, role-based RLS policies). Bookings, front desk, housekeeping, restaurant POS, reporting and immigration (SIRE) export. 20 Vitest unit suites and Playwright E2E tests. Two-person team.*
 
 <a href="https://nessastay-pms-mu.vercel.app"><img src="assets/nessastay.jpg" width="100%" alt="Panel administrativo de NessaStay"></a>
 
-**[Bitácora de archivo](https://github.com/HernandoMendozaIng/bitacora-archivo-unad)**: en la monitoría revisábamos miles de expedientes a mano. La hice para ir más rápido: lee la cédula con la cámara, le dictas los documentos y lleva el avance de cada monitor. La usamos todos los días.<br>
-*We had to check thousands of student files by hand. This app reads the ID with the camera, takes the documents by voice and tracks each assistant's progress. We use it daily.*
+[Demo](https://nessastay-pms-mu.vercel.app) · [Código / Code](https://github.com/HernandoMendozaIng/nessastay-pms)
 
-<a href="https://github.com/HernandoMendozaIng/bitacora-archivo-unad"><img src="assets/bitacora.jpg" width="100%" alt="Tablero de la bitácora con expedientes revisados y actividad por día"></a>
+**[AlertApp](https://github.com/HernandoMendozaIng/alertapp-valledupar)** · Ruteo seguro con análisis geoespacial / *Safe routing with geospatial analysis*
 
-**[Hotel Los Veleros](https://web-veleros.vercel.app)**: el sitio nuevo de un hotel en Pozos Colorados, con buscador de disponibilidad.<br>
-*New website for a hotel in Santa Marta, with an availability search.*<br>
-Next.js · Tailwind · [Código / Code](https://github.com/HernandoMendozaIng/web-Veleros)
-
-<a href="https://web-veleros.vercel.app"><img src="assets/veleros.jpg" width="100%" alt="Portada del sitio de Hotel Los Veleros"></a>
-
-**[AlertApp](https://github.com/HernandoMendozaIng/alertapp-valledupar)**: mi proyecto de grado. Mapa de riesgo de Valledupar que propone la ruta más segura a pie, en bici o en carro según los reportes de la gente.<br>
-*My capstone project: a risk map of Valledupar that suggests the safest route based on community reports.*<br>
-Spring Boot · PostgreSQL · Python · scikit-learn · React · Leaflet
+Proyecto de grado. Monolito modular en Spring Boot (paquetes por dominio: alertas, reportes, rutas, seguridad), Spring Security con JWT, JPA, migraciones con Flyway, PostgreSQL y documentación OpenAPI. Microservicio en FastAPI que aplica clustering **DBSCAN** (scikit-learn, distancia haversine) sobre los reportes ciudadanos para detectar zonas críticas y ponderar el riesgo de cada ruta. Frontend en React con Leaflet. CI con GitHub Actions.<br>
+*Capstone project. Modular Spring Boot monolith (domain packages), Spring Security + JWT, JPA, Flyway migrations, PostgreSQL and OpenAPI docs. FastAPI microservice running DBSCAN clustering (scikit-learn, haversine) over citizen reports to detect hotspots and weight route risk. React + Leaflet frontend. GitHub Actions CI.*
 
 <a href="https://github.com/HernandoMendozaIng/alertapp-valledupar"><img src="assets/alertapp.jpg" width="100%" alt="Mapa de Valledupar con una ruta segura a pie"></a>
 
-Ahora estoy haciendo con una compañera la web del Centro Clínico Santiago, una IPS de Santa Marta, con la consulta de resultados en Laravel. El código es del cliente.<br>
-*I'm currently building the website for a medical clinic in Santa Marta with a teammate, including a lab results portal in Laravel. The code belongs to the client.*
+[Código / Code](https://github.com/HernandoMendozaIng/alertapp-valledupar)
+
+**[Bitácora de archivo](https://github.com/HernandoMendozaIng/bitacora-archivo-unad)** · Digitalización de la revisión documental / *Document review digitization*
+
+Monorepo en TypeScript (`apps/web`, `packages/core`, `packages/reglas`) con la lógica de negocio desacoplada de la interfaz y probada con Vitest. Firestore con reglas de seguridad por rol y caché local para trabajo sin conexión, lectura de cédula por cámara y registro por voz. En uso diario por el equipo de monitores de la UNAD.<br>
+*TypeScript monorepo with business logic decoupled from the UI and tested with Vitest. Firestore with role-based security rules and offline cache, ID scanning by camera and voice input. Used daily by the university's records team.*
+
+<a href="https://github.com/HernandoMendozaIng/bitacora-archivo-unad"><img src="assets/bitacora.jpg" width="100%" alt="Tablero de la bitácora con expedientes revisados y actividad por día"></a>
+
+[Demo](https://bitacora-archivo-unad-web-roan.vercel.app) · [Código / Code](https://github.com/HernandoMendozaIng/bitacora-archivo-unad)
+
+**[Hotel Los Veleros](https://web-veleros.vercel.app)** · Sitio corporativo / *Corporate website*
+
+Next.js 16 (App Router) con React 19 y Tailwind, rutas de API para el formulario de contacto, buscador de disponibilidad y despliegue continuo en Vercel.<br>
+*Next.js 16 (App Router), React 19 and Tailwind, API routes for the contact form, availability search and continuous deployment on Vercel.*
+
+<a href="https://web-veleros.vercel.app"><img src="assets/veleros.jpg" width="100%" alt="Portada del sitio de Hotel Los Veleros"></a>
+
+[Demo](https://web-veleros.vercel.app) · [Código / Code](https://github.com/HernandoMendozaIng/web-Veleros)
+
+---
+
+**Otros trabajos · Other work:** portal de resultados de laboratorio en Laravel para el Centro Clínico Santiago (código del cliente) · backend en Express con JWT, rate limiting y Helmet para el catálogo de una plastificadora · automatización de procesamiento de datos en Python.<br>
+*Lab results portal in Laravel for a medical clinic (client-owned code) · Express backend with JWT, rate limiting and Helmet for a manufacturer's catalog · Python data processing automation.*
