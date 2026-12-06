@@ -1,26 +1,56 @@
-## Hernando Mendoza
+<img src="assets/cabecera.jpg" width="100%" alt="Hernando Mendoza, desarrollador full stack junior en Santa Marta, Colombia. A la derecha, la bahía de Taganga.">
 
-Desarrollador full stack junior en Santa Marta, Colombia. Terminé Ingeniería de Sistemas en la UNAD y en febrero de 2027 empiezo la especialización en Ciencia de Datos y Analítica.
+Terminé Ingeniería de Sistemas en la UNAD y en febrero de 2027 empiezo la especialización en Ciencia de Datos y Analítica. He hecho sitios y sistemas para una clínica, hoteles y pymes de la Costa: desde hablar con el cliente y escribir la especificación hasta las pruebas y el despliegue.
 
-He hecho sitios y sistemas para una clínica, hoteles y pymes de la Costa: desde hablar con el cliente y escribir la especificación hasta las pruebas y el despliegue.
+Busco mi primer empleo como desarrollador, remoto o presencial en Santa Marta o Valledupar.
 
-### Proyectos
+## Proyectos
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [NessaStay PMS](https://github.com/HernandoMendozaIng/nessastay-pms) · [demo](https://nessastay-pms-mu.vercel.app) | Gestión hotelera para varios hoteles: reservas, recepción, reportes y registro SIRE. Hecho con un compañero. | React, TypeScript, Supabase, Vitest, Playwright |
-| [Bitácora de archivo UNAD](https://github.com/HernandoMendozaIng/bitacora-archivo-unad) · [demo](https://bitacora-archivo-unad-web-roan.vercel.app) | Sistema que uso en la monitoría de la UNAD para reorganizar expedientes: lee la cédula con OCR y por código de barras, y registra por dictado de voz. 137 pruebas. | React, TypeScript, Firebase, Tesseract, Vitest |
-| [Hotel Los Veleros](https://github.com/HernandoMendozaIng/web-Veleros) · [demo](https://web-veleros.vercel.app) | Rediseño del sitio de un hotel de Santa Marta. | Next.js, TypeScript, Tailwind CSS, Framer Motion |
-| [AlertApp Valledupar](https://github.com/HernandoMendozaIng/alertapp-valledupar) | Proyecto de grado: app móvil y web con mapa de riesgo, rutas seguras y alertas en tiempo real. Pruebas en GitHub Actions. | React, Leaflet, Java (Maven), FastAPI, scikit-learn, Playwright |
-| Centro Clínico Santiago *(código del cliente)* | Sitio web y consulta de resultados de una IPS de Santa Marta, con pruebas unitarias y de extremo a extremo. | Next.js, TypeScript, Vitest, Playwright |
-| [AsistQR](https://github.com/HernandoMendozaIng/asistqr-prototipo) | Prototipo de control de asistencia con código QR. | HTML, CSS, JavaScript |
+### NessaStay PMS
 
-### Con qué trabajo
+<a href="https://nessastay-pms-mu.vercel.app"><img src="assets/nessastay.jpg" width="100%" alt="Panel administrativo de NessaStay con sedes, empleados, habitaciones y rendimiento por departamento"></a>
+
+Gestión hotelera para varios hoteles: reservas, recepción, housekeeping, restaurante, reportes y registro SIRE. La hice con un compañero.
+
+**React, TypeScript, Supabase, Vitest, Playwright.** [Ver la demo](https://nessastay-pms-mu.vercel.app) o [el código](https://github.com/HernandoMendozaIng/nessastay-pms).
+
+### Bitácora de archivo UNAD
+
+<a href="https://github.com/HernandoMendozaIng/bitacora-archivo-unad"><img src="assets/bitacora.jpg" width="100%" alt="Tablero de Registro y Control con expedientes revisados, cajas culminadas y un mapa de actividad por día"></a>
+
+El sistema que usamos en la monitoría de la UNAD para reorganizar los expedientes de los estudiantes. Lee la cédula con OCR y por código de barras, registra los documentos por dictado de voz y lleva el avance de cada monitor. Tiene 137 pruebas.
+
+**React, TypeScript, Firebase, Tesseract, Vitest.** [Ver la demo](https://bitacora-archivo-unad-web-roan.vercel.app) o [el código](https://github.com/HernandoMendozaIng/bitacora-archivo-unad).
+
+### Hotel Los Veleros
+
+<a href="https://web-veleros.vercel.app"><img src="assets/veleros.jpg" width="100%" alt="Portada del sitio de Hotel Los Veleros: el mar al atardecer y un buscador de disponibilidad"></a>
+
+Rediseño del sitio de un hotel en Pozos Colorados, Santa Marta, con buscador de disponibilidad y reserva.
+
+**Next.js, TypeScript, Tailwind CSS, Framer Motion.** [Ver la demo](https://web-veleros.vercel.app) o [el código](https://github.com/HernandoMendozaIng/web-Veleros).
+
+### AlertApp Valledupar
+
+<a href="https://github.com/HernandoMendozaIng/alertapp-valledupar"><img src="assets/alertapp.jpg" width="100%" alt="Mapa de Valledupar con una ruta segura a pie que evita los tramos con reportes"></a>
+
+Mi proyecto de grado: app móvil y web con mapa de riesgo, rutas seguras y alertas en tiempo real para las comunas 3 y 4 de Valledupar. Las pruebas corren en GitHub Actions.
+
+**React, Leaflet, Java (Maven), FastAPI, scikit-learn, Playwright.** [Ver el código](https://github.com/HernandoMendozaIng/alertapp-valledupar).
+
+### Otros trabajos
+
+- **Centro Clínico Santiago:** sitio web y consulta de resultados de una IPS de Santa Marta, con pruebas unitarias y de extremo a extremo. Next.js, TypeScript, Vitest y Playwright. El código es del cliente.
+- **[AsistQR](https://github.com/HernandoMendozaIng/asistqr-prototipo):** prototipo de control de asistencia con código QR, en HTML, CSS y JavaScript.
+
+## Con qué trabajo
 
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS
 - **Backend y datos:** Node.js, Express, Supabase, Firebase, PostgreSQL, Python
 - **Pruebas:** Vitest, Playwright, GitHub Actions
 
----
+## In English
 
-**In English:** junior full stack developer from Santa Marta, Colombia. I build websites and internal tools for clinics, hotels and small businesses with React, Next.js and TypeScript, and I'm starting a postgraduate program in Data Science and Analytics in February 2027.
+Junior full stack developer from Santa Marta, Colombia. I build websites and internal tools for clinics, hotels and small businesses with React, Next.js and TypeScript, and I'm starting a postgraduate program in Data Science and Analytics in February 2027. Open to remote roles.
+
+<sub>Foto de la cabecera: "Bahía de Taganga - Santa Marta Colombia", de Hugo Quintero, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), vía [Flickr](https://www.flickr.com/photos/92529460@N00/6824220351). Recortada.</sub>
