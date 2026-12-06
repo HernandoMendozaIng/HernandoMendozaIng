@@ -1,8 +1,12 @@
 <img src="assets/cabecera.jpg" width="100%" alt="Hernando Mendoza, desarrollador full stack junior en Santa Marta, Colombia. A la derecha, la bahía de Taganga.">
 
-Terminé Ingeniería de Sistemas en la UNAD y en febrero de 2027 empiezo la especialización en Ciencia de Datos y Analítica. He hecho sitios y sistemas para una clínica, hoteles y pymes de la Costa: desde hablar con el cliente y escribir la especificación hasta las pruebas y el despliegue.
+Terminé Ingeniería de Sistemas en la UNAD. He hecho sitios y sistemas para una clínica, hoteles y pymes de la Costa: desde hablar con el cliente y escribir la especificación hasta las pruebas y el despliegue.
 
-Busco mi primer empleo como desarrollador, remoto o presencial en Santa Marta o Valledupar.
+**Ahora mismo**
+
+- **Trabajando en:** el sitio web y la consulta de resultados del Centro Clínico Santiago.
+- **Lo que viene:** la especialización en Ciencia de Datos y Analítica, desde febrero de 2027.
+- **Busco:** mi primer empleo como desarrollador, remoto o presencial en Santa Marta o Valledupar.
 
 ## Proyectos
 
@@ -45,9 +49,17 @@ Mi proyecto de grado: app móvil y web con mapa de riesgo, rutas seguras y alert
 
 ## Con qué trabajo
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS
-- **Backend y datos:** Node.js, Express, Supabase, Firebase, PostgreSQL, Python
-- **Pruebas:** Vitest, Playwright, GitHub Actions
+**Frontend**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind&perline=8&theme=light" alt="Frontend: ts, js, react, nextjs, astro, tailwind" height="48"></picture>
+
+**Backend y datos**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,postgres,python,java,fastapi&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,postgres,python,java,fastapi&perline=8&theme=light" alt="Backend y datos: nodejs, express, supabase, firebase, postgres, python, java, fastapi" height="48"></picture>
+
+**Pruebas y despliegue**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,playwright,githubactions,git,vercel&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,playwright,githubactions,git,vercel&perline=8&theme=light" alt="Pruebas y despliegue: vitest, playwright, githubactions, git, vercel" height="48"></picture>
 
 ## In English
 
